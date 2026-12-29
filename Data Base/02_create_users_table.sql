@@ -1,0 +1,19 @@
+USE online_kitchen;
+
+CREATE TABLE users (
+    user_id INT AUTO_INCREMENT PRIMARY KEY,
+
+    full_name VARCHAR(100) NOT NULL,
+
+    email VARCHAR(255) NOT NULL UNIQUE,
+
+    password_hash VARCHAR(255) NOT NULL,
+
+    phone VARCHAR(20),
+
+    role VARCHAR(20) NOT NULL DEFAULT 'CUSTOMER',
+
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+SHOW TABLES;
+DESCRIBE users;
